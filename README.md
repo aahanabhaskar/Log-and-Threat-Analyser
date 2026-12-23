@@ -1,7 +1,7 @@
 # Log and Threat Analyser
-A beginner-friendly Python project that reads login logs, detects suspicious IP addresses using a simple brute-force rule, saves a CSV report, and shows the results on a Streamlit dashboard.
+A Python project that reads login logs, detects suspicious IP addresses using a simple brute-force rule, saves a CSV report, and shows the results on a Streamlit dashboard.
  
- **Note:** All logs and IP addresses in this project are **fictional** and randomly generated. None of them belong to a real person or system.
+ **Note:** All logs and IP addresses in this project are **superficial** and randomly generated. None of them belong to a real person or system.
  
 ---
  
