@@ -4,10 +4,12 @@ def write_report(counts, filename):
         writer = csv.writer(f)
         writer.writerow(["IP", "Failed Attempts", "Status"])
         for ip, count in counts.items():
-            if count >= 5:
+            if count >= 8:
                 status = "Suspicious"
+            elif count>=5 and count<8:
+                status = "Attention Needed"
             else:
-                status = "OK"
+                status = "Safe"
             writer.writerow([ip, count, status])
 logs=[]
 file=input("Enter file name with extension: ")
