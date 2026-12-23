@@ -78,4 +78,4 @@ def log_textfile(lognew):
         fileob.write(i+"\n")
     fileob.close()
 log_textfile(val)
-#All the logs Generated are Hypothetical
+#All the logs generated are hypothetical and are not linked to any real IP address
